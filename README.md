@@ -1,5 +1,5 @@
 # Hi, I'm Mark Salvador!  
-[Marketing Technologist](https://github.com/marksalvador) • [CRM & Automation Specialist](https://www.linkedin.com/in/mark-allan-salvador-0832b1199)
+[Marketing Technologist](https://github.com/malsmr21) • [CRM & Automation Specialist](https://www.linkedin.com/in/mark-allan-salvador-0832b1199)
 
 [![Keap](https://img.shields.io/badge/CRM-Keap-green)](https://keap.com)
 [![Zapier](https://img.shields.io/badge/Automation-Zapier-yellow)](https://zapier.com)
