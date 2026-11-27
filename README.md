@@ -53,18 +53,16 @@ Selected production campaigns from a multi-location hearing healthcare practice 
 
 ### AI Lead Qualifier
 
-**JotForm → Make.com (AI scoring + router) → GoHighLevel**
+**JotForm → Make.com (AI scoring + router) → GoHighLevel → Slack**
 
-A lead form submission triggers a Make.com scenario through a webhook. The scenario scores each lead from budget, timeline, and an AI fit assessment, then routes it into a **hot**, **warm**, or **cold** tier. In GoHighLevel it creates the contact, applies the tier tag, opens an opportunity, and adds the AI's notes. Tag-triggered GoHighLevel workflows then send the matching follow-up email, so no emails go out from Make itself.
+A lead form submission triggers a Make.com scenario through a webhook. The scenario scores each lead from budget, timeline, and an AI fit assessment, then routes it into a **hot**, **warm**, or **cold** tier. In GoHighLevel it creates the contact, applies the tier tag, opens an opportunity, and adds the AI's notes. Tag-triggered GoHighLevel workflows then send the matching follow-up email and alert the team in Slack for hot and warm leads. Leads the AI flags as suspicious go to manual review and never receive an automatic email.
 
-*(Architecture walkthrough repository coming soon)*
+📄 [View the full walkthrough, screenshots, and importable blueprint](https://github.com/malsmr21/AI-Lead-Qualifier)
 
 ### In progress
 
 - **GoHighLevel New Lead Follow-up Workflow:** pipeline, custom fields, calendar, and automated follow-up for a sample hearing clinic
 - **WordPress form → n8n → Gmail / GoHighLevel:** lead flow demo built on a local WordPress test site
-
----
 
 ## 🔗 Integration Projects (Keap + Zapier)
 
