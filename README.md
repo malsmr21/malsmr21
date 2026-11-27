@@ -19,6 +19,9 @@ I love transforming business processes into seamless, automated customer journey
 
 ## ⚡ Featured Projects
 
+- **Keap + ModMed EHR API → Multi-Location Patient Lifecycle Architecture**
+  - [Live Keap Workflows Portfolio: 9 Production Campaigns (API Sync, Missed-Call SMS, Onboarding & Surgery Journeys)](https://github.com/malsmr21/Live-Keap-Workflows-Portfolio)
+
 - **OnceHub → Zapier → Keap → Teachworks**  
   - [Smart Scheduling → CRM → Lesson Management Automation](https://github.com/malsmr21/Integration-and-Automation-Flow-OnceHub-Zapier-Keap-Teachworks)  
 
